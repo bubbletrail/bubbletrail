@@ -24,13 +24,7 @@ abstract class _$DiveListLoadedCWProxy {
   /// ```dart
   /// DiveListLoaded(...).copyWith(id: 12, name: "My name")
   /// ```
-  DiveListLoaded call({
-    List<Dive> dives,
-    List<Site> sites,
-    Set<String> tags,
-    Set<String> buddies,
-    Set<String> activeBuddies,
-  });
+  DiveListLoaded call({List<Dive> dives, List<Site> sites, Set<String> tags, Set<String> buddies, Set<String> activeBuddies});
 }
 
 /// Callable proxy for `copyWith` functionality.
@@ -53,8 +47,7 @@ class _$DiveListLoadedCWProxyImpl implements _$DiveListLoadedCWProxy {
   DiveListLoaded buddies(Set<String> buddies) => call(buddies: buddies);
 
   @override
-  DiveListLoaded activeBuddies(Set<String> activeBuddies) =>
-      call(activeBuddies: activeBuddies);
+  DiveListLoaded activeBuddies(Set<String> activeBuddies) => call(activeBuddies: activeBuddies);
 
   /// Creates a new instance with the provided field values.
   /// Passing `null` to a nullable field nullifies it, while `null` for a non-nullable field is ignored. To update a single field use `DiveListLoaded(...).copyWith.fieldName(value)`.

@@ -370,8 +370,7 @@ class _ImportExportButtons extends StatelessWidget {
         bytes: bytes,
         dialogTitle: dialogTitle,
         fileName: fileName,
-        type: FileType.custom,
-        allowedExtensions: [extension],
+        darwinOptions: DarwinOptions(saveExtensions: [extension]),
       );
 
       if (result != null) {
