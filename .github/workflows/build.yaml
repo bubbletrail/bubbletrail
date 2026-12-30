@@ -27,6 +27,8 @@ jobs:
           fetch-depth: 0
       - id: calver
         uses: docker://ghcr.io/calmh/calver:latest
+        with:
+          offset_days: 7
       - run: |
           echo "VERSION=${{ steps.calver.outputs.version }}" >> "$GITHUB_ENV"
       - id: isrelease
